@@ -24,7 +24,7 @@ Werkzeuge, Frameworks und Ressourcen für Penetrationstests und Red-Team-Einsät
 > [!TIP]
 > Dein Gegenüber verteidigt? Das passende Defensiv-Arsenal findest du in **[BlueCore](https://github.com/SRC0R3/BlueCore)**.
 
-**Legende:** <img src="assets/icons/linux.svg" height="16" alt="Linux" title="Linux"> Linux &nbsp;·&nbsp; <img src="assets/icons/windows.svg" height="16" alt="Windows" title="Windows"> Windows &nbsp;·&nbsp; <img src="assets/icons/apple.svg" height="16" alt="macOS" title="macOS"> macOS &nbsp;·&nbsp; <img src="assets/icons/web.svg" height="16" alt="Web/Online" title="Web/Online"> Web/Online &nbsp;·&nbsp; <img src="assets/icons/python.svg" height="16" alt="Python" title="Python"> Python &nbsp;·&nbsp; <img src="assets/icons/archived.svg" height="16" alt="archiviert" title="archiviert"> archiviert
+**Legende:** <img src="assets/icons/linux.svg" height="16" alt="Linux" title="Linux"> Linux &nbsp;·&nbsp; <img src="assets/icons/windows.svg" height="16" alt="Windows" title="Windows"> Windows &nbsp;·&nbsp; <img src="assets/icons/apple.svg" height="16" alt="macOS" title="macOS"> macOS &nbsp;·&nbsp; <img src="assets/icons/web.svg" height="16" alt="Web/Online" title="Web/Online"> Web/Online &nbsp;·&nbsp; <img src="assets/icons/python.svg" height="16" alt="Python" title="Python"> Python &nbsp;·&nbsp; <img src="assets/icons/usb.svg" height="16" alt="Hardware/USB" title="Hardware/USB"> Hardware &nbsp;·&nbsp; <img src="assets/icons/archived.svg" height="16" alt="archiviert" title="archiviert"> archiviert
 
 ---
 
